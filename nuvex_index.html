@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NUVEX · Soluciones digitales para tu negocio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap">
+<style>
+:root{--bg:#f0f2ee;--card:#fff;--ink:#111;--mut:#555;--line:#d9ddd5;--sky1:#0094ff;--sky2:#66d0ff;--dark:#111;--onDark:#fff;--gold:#ffb400;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101214;--card:#1a1d20;--ink:#f1f3f0;--mut:#a5abb0;--line:#2c3136;--sky1:#0a5fb0;--sky2:#2b8fc9;--dark:#f1f3f0;--onDark:#111}}
+:root[data-theme="dark"]{--bg:#101214;--card:#1a1d20;--ink:#f1f3f0;--mut:#a5abb0;--line:#2c3136;--sky1:#0a5fb0;--sky2:#2b8fc9;--dark:#f1f3f0;--onDark:#111}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,Arial,sans-serif;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em;text-decoration:none}
+.brand img{height:36px;border-radius:3px}
+nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;font-size:.85rem;font-weight:500}
+nav ul a{text-decoration:none;color:var(--mut)}
+@media(max-width:700px){nav ul{display:none}}
+.hero{background:linear-gradient(180deg,var(--sky1),var(--sky2));color:#fff;text-align:center;padding:56px 0 64px}
+.stars{color:var(--gold);font-size:2rem;letter-spacing:.12em}
+.search{max-width:420px;height:38px;margin:18px auto 30px;border:1px solid rgba(0,0,0,.45);border-radius:20px;background:rgba(255,255,255,.2)}
+.hero h1{font-weight:300;letter-spacing:.14em;font-size:clamp(1.6rem,5vw,2.8rem);margin:0;text-transform:uppercase;color:#111}
+.hero p{font-size:clamp(1rem,2.5vw,1.4rem);margin:8px 0 26px;color:#111;font-weight:400}
+.btn{display:inline-block;background:#111;color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:600;font-size:.9rem}
+.nfc{text-align:center;padding:44px 0 32px}
+.nfc svg{width:120px;height:auto;stroke:var(--ink)}
+.nfc strong{display:block;margin-top:8px;font-size:.95rem}
+section{padding:48px 0}
+h2{font-size:1.5rem;margin:0 0 6px;letter-spacing:.02em}
+.lead{color:var(--mut);margin:0 0 24px;max-width:680px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px;font-size:1.05rem}
+.card ul{margin:0;padding-left:18px;color:var(--mut);font-size:.9rem}
+.plan{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.plan header{background:var(--dark);color:var(--onDark);text-align:center;padding:20px 12px}
+.plan header h3{margin:0;font-size:1.15rem}
+.plan header b{display:block;font-size:2.2rem;line-height:1.2}
+.plan header small{opacity:.8}
+.plan ul{padding:18px 18px 22px 36px}
+.tag{display:inline-block;background:var(--sky2);color:#111;font-size:.7rem;font-weight:700;padding:2px 10px;border-radius:12px;margin-bottom:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--card);border-radius:12px;font-size:.9rem}
+th,td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--dark);color:var(--onDark)}
+.two{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;font-size:.92rem}
+.steps li::before{content:counter(s);display:block;font-size:1.6rem;font-weight:700;color:var(--sky1)}
+.cta{background:var(--dark);color:var(--onDark);text-align:center;border-radius:20px;padding:40px 20px}
+.cta .btn{background:var(--onDark);color:var(--dark)}
+footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--mut);font-size:.8rem}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="brand" href="#inicio"><img src="data:image/png;base64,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" alt="Logo NUVEX">NUVEX</a>
+<ul><li><a href="#servicios">Servicios</a></li><li><a href="#tarifas">Tarifas</a></li><li><a href="#nfc">NFC</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#contacto">Contacto</a></li></ul>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="wrap">
+<div class="stars" aria-hidden="true">★★★★★</div>
+<div class="search" aria-hidden="true"></div>
+<h1>Tecnología sencilla</h1>
+<p>Negocios mejor conectados.</p>
+<a class="btn" href="#contacto">Pide información</a>
+</div></header>
+
+<div class="nfc" id="nfc"><div class="wrap">
+<svg viewBox="0 0 120 150" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M32 18c16-12 40-12 56 0M42 30c10-7 26-7 36 0M52 41c5-3 11-3 16 0"/>
+<rect x="34" y="55" width="52" height="88" rx="8"/><path d="M50 63h20"/></svg>
+<strong>ACERCA TU MÓVIL AQUÍ</strong>
+</div></div>
+
+<section id="quienes"><div class="wrap">
+<h2>Quiénes somos</h2>
+<p class="lead">NUVEX ayuda a pequeños negocios y establecimientos locales a mejorar su presencia digital con soluciones tecnológicas sencillas, prácticas y accesibles: bares, restaurantes, cafeterías, heladerías y comercios que buscan una imagen más profesional y mejor relación con sus clientes online.</p>
+<div class="grid">
+<div class="card"><h3>Simplicidad</h3><p class="lead" style="margin:0">Procesos claros.</p></div>
+<div class="card"><h3>Profesionalidad</h3><p class="lead" style="margin:0">Resultado cuidado.</p></div>
+<div class="card"><h3>Accesibilidad</h3><p class="lead" style="margin:0">Inversión contenida y modalidades adaptadas a cada establecimiento.</p></div>
+</div></div></section>
+
+<section id="servicios" style="padding-top:0"><div class="wrap">
+<h2>Qué hacemos</h2>
+<div class="two" style="margin-top:18px">
+<div class="card"><h3>NFC para reseñas de Google</h3>
+<p class="lead" style="margin:0 0 10px">El cliente acerca el móvil y accede directamente a las reseñas de Google de tu establecimiento.</p>
+<ul><li>Soporte NFC configurado con el enlace de reseñas del negocio</li><li>Personalización básica y prueba de lectura antes de la entrega</li><li>Indicaciones de uso para el personal del local</li></ul></div>
+<div class="card"><h3>Diseño y desarrollo web</h3>
+<p class="lead" style="margin:0 0 10px">Páginas web personalizadas, modernas y responsive.</p>
+<ul><li>Presentación del local, carta/menú y precios</li><li>Galería, horarios y ubicación</li><li>Contacto y WhatsApp, con navegación sencilla</li></ul></div>
+</div></div></section>
+
+<section id="tarifas" style="padding-top:0"><div class="wrap">
+<h2>Modalidades y tarifas</h2>
+<p class="lead">Tres modalidades de pago único. Todos los precios no incluyen IVA.</p>
+<div class="grid">
+<article class="card plan"><header><span class="tag">MÁS COMPLETO</span><h3>Servicio Integral</h3><b>550 €</b><small>Pago único</small></header>
+<ul><li>Página web personalizada</li><li>Hosting 1 año (gestionado por NUVEX)</li><li>Dominio contratado por el cliente</li><li>1 soporte NFC de regalo</li><li>50 % de descuento en NFC adicionales</li><li>Configuración inicial a cargo de NUVEX</li></ul></article>
+<article class="card plan"><header><h3>Web + Hosting</h3><b>500 €</b><small>Pago único</small></header>
+<ul><li>Página web personalizada</li><li>Hosting 1 año (gestionado por NUVEX)</li><li>1 soporte NFC de regalo</li><li>Guía para dominio y servicios (el cliente lo configura)</li></ul></article>
+<article class="card plan"><header><h3>Desarrollo Web</h3><b>450 €</b><small>Pago único</small></header>
+<ul><li>Página web personalizada</li><li>1 soporte NFC de regalo</li><li>Entrega de códigos</li><li>Guía para hosting y dominio (puesta en marcha a cargo del cliente)</li></ul></article>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>Comparativa</h2>
+<div class="scroll" style="margin-top:16px"><table>
+<tr><th>Prestación</th><th>Integral 550 €</th><th>Web+Host. 500 €</th><th>Desarrollo 450 €</th></tr>
+<tr><td>Diseño y desarrollo web</td><td>Incluido</td><td>Incluido</td><td>Incluido</td></tr>
+<tr><td>Hosting primer año</td><td>Incluido</td><td>Incluido</td><td>No</td></tr>
+<tr><td>Dominio</td><td>Cliente</td><td>Cliente</td><td>Cliente</td></tr>
+<tr><td>NFC de regalo</td><td>1 ud.</td><td>1 ud.</td><td>1 ud.</td></tr>
+<tr><td>Dto. NFC adicional</td><td>50 %</td><td>—</td><td>—</td></tr>
+<tr><td>Configuración inicial</td><td>NUVEX</td><td>Cliente + guía</td><td>Cliente + guía</td></tr>
+<tr><td>Entrega de código</td><td>Según proyecto</td><td>Según proyecto</td><td>Incluida</td></tr>
+</table></div></div></section>
+
+<section style="padding-top:0"><div class="wrap two">
+<div class="card"><h3>NFC adicionales y ampliaciones</h3>
+<p class="lead" style="margin:0 0 10px">Tarjetas NFC personalizadas para reseñas en Google: <b>20 €/ud.</b> (sin IVA). Clientes de Servicio Integral: <b>10 €/ud.</b></p>
+<ul><li>Modificaciones de la web tras la entrega: presupuesto aparte</li><li>Hosting a partir del 2.º año: presupuesto bajo demanda</li><li>Reservas online, tienda, multiidioma u otras integraciones: proyecto aparte</li></ul></div>
+<div class="card"><h3>Alcance del desarrollo web</h3>
+<p class="lead" style="margin:0 0 6px"><b>Incluye</b> (salvo acuerdo escrito distinto): sitio one-page o pocas secciones, diseño responsive, integración de contenidos del cliente, contacto/WhatsApp, optimización básica y una ronda de revisiones menores.</p>
+<p class="lead" style="margin:0"><b>No incluye:</b> redacción o sesión fotográfica, tienda/reservas con pasarela, publicidad o SEO avanzado, mantenimiento continuo de contenidos.</p></div>
+</div></section>
+
+<section id="proceso" style="padding-top:0"><div class="wrap">
+<h2>Cómo trabajamos</h2>
+<ol class="steps" style="margin-top:16px"><li>Conocemos el negocio</li><li>Preparamos la solución</li><li>Presentamos web y NFC</li><li>Entrega tras aceptación y pago</li></ol>
+<p class="lead" style="margin-top:20px">Sin cuotas mensuales de mantenimiento NUVEX en modalidades estándar. Dominio siempre a cargo del establecimiento; hosting del 1.er año solo en las modalidades 1 y 2. Para empezar necesitamos logo, textos y fotos en calidad suficiente, el enlace de reseñas de Google y un interlocutor para validaciones.</p>
+</div></section>
+
+<section id="contacto" style="padding-top:0"><div class="wrap"><div class="cta">
+<h2>Lleva tu negocio al siguiente nivel</h2>
+<p style="margin:8px 0 22px;opacity:.85">Cuéntanos tu negocio y te proponemos la modalidad que mejor encaja.</p>
+<a class="btn" href="#inicio">Contacta con NUVEX</a>
+</div></div></section>
+
+<footer><div class="wrap">NUVEX · Tecnología sencilla. Negocios mejor conectados. · Precios sin IVA</div></footer>
+</body>
+</html>
